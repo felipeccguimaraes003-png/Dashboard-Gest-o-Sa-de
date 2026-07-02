@@ -11,7 +11,7 @@ Para rodar o projeto:
     cd dashboard_saude
     streamlit run app.py
 
-Autor: gerado com auxílio de IA com base no projeto do 1º semestre.
+Autor: Felipe Costa Guimarães e Silva
 """
 
 import streamlit as st
